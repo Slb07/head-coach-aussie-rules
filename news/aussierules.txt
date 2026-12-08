@@ -4,4 +4,8 @@
 # ID is required: a new ID = players see it once. Keep the words short (about 4-5 lines).
 # Optional: FROM / UNTIL (game version like 1.0.3), EXPIRES (2027-01-31), BUTTON: LABEL | https://link
 # Only letters, numbers and ! " # % & ( ) + , - . / : ? ' = < > work (no $ in this game's font). {Braces} make words gold.
-# No items yet: the game shows nothing until one is added below.
+
+ID: 2026-12-afl-welcome
+TITLE: WELCOME TO HEAD COACH AUSSIE RULES!
+
+THANKS FOR TESTING! YOU COACH FROM THE BOX: SET THE {GAME PLAN}, MAKE THE {CALLS} AND RUN THE {BENCH} WHILE IT PLAYS OUT LIVE. FOUND A BUG OR GOT AN IDEA? {SEND FEEDBACK} IS IN SETTINGS.
