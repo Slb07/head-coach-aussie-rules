@@ -5,6 +5,13 @@
 # Optional: FROM / UNTIL (game version like 1.0.3), EXPIRES (2027-01-31), BUTTON: LABEL | https://link
 # Only letters, numbers and ! " # % & ( ) + , - . / : ? ' = < > work (no $ in this game's font). {Braces} make words gold.
 
+ID: 2026-12-afl-discord
+TITLE: JOIN US ON DISCORD
+BUTTON: JOIN THE DISCORD | https://discord.gg/2fMq4qNnuh
+EXPIRES: 2027-06-30
+
+WE HAVE A {DISCORD} NOW! TESTERS TALK IN {#TESTERS}, AND YOU CAN REPORT BUGS, ASK FOR FEATURES AND SHARE LEAGUES. ONE SERVER FOR EVERY HEAD COACH GAME.
+===
 ID: 2026-12-afl-welcome
 TITLE: WELCOME TO HEAD COACH AUSSIE RULES!
 
